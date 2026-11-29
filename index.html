@@ -20,11 +20,10 @@
 
             <form action="https://api.web3forms.com/submit" method="POST">
                 
-                
                 <input type="hidden" name="access_key" value="39790068-e076-4bfa-99b9-9e9bc1987a4c">
 
                 <div class="form-group">
-                    <label for="name">Dein Name / Stream-Name:</label>
+                    <label for="name">Dein Name :</label>
                     <input type="text" id="name" name="name" required>
                 </div>
 
@@ -44,7 +43,13 @@
                     </div>
                 </div>
 
-                
+                <div class="checkbox-group" style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 15px;">
+                    <input type="checkbox" id="privacy" name="datenschutz" required style="width: auto; margin-top: 4px;">
+                    <label for="privacy" style="font-size: 0.9em;">
+                        Ich akzeptiere die <a href="datenschutz.html" target="_blank">Datenschutzerklärung</a> und bin mit der Verarbeitung meiner Daten zum Versand einverstanden.
+                    </label>
+                </div>
+
                 <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
 
                 <button type="submit">Autogrammkarte bestellen </button>
@@ -56,6 +61,7 @@
             <a href="https://streamelements.com/j0meyer/tip" target="_blank" class="donate-button">Unterstütze mich mit einer kleinen Spende damit ich weiter kostenlose Autogrammkarten anbieten kann :)</a>
 
         </main>
+        
     </div>
     
 </body>
